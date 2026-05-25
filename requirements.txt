@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+chromadb
+sentence-transformers
+google-generativeai
+streamlit
+PyPDF2
+requests
+beautifulsoup4
+pytest
+httpx
+pytest-asyncio
